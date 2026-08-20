@@ -1,0 +1,18 @@
+citHeader("To cite package 'FITclust' publications use:")
+
+
+bibentry(
+  bibtype = "Manual",
+  title   = "FITclust: Fair Interpolated Transport for Group-Fair Clustering",
+  author  = c(
+    person(given = c("Jesse", "S."), family = "Ghashti"),
+    person(given = "Warren", family = "Hare"),
+    person(given = c("John", "R.J."), family = "Thompson")
+  ),
+  year    = "2026",
+  note    = "R package version 1.0.0",
+  textVersion = "Ghashti, J.S., Hare, W., and J.R.J. Thompson (2025). FITclust: Fair Interpolated Transport for Group-Fair Clustering. R package version 1.0.0."
+)
+
+
+citFooter("For BibTeX entries, call: toBibtex(citation('FITclust'))")
